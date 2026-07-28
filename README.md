@@ -3,6 +3,6 @@ Weather app’s suck,so we made our own.This is Qweather a simple weather foreca
 
 Start using Qweather now,it’s safe and reliable
 
-Check it out now! 🌈🎉: h1.nu/qweather
+Check it out now! 🌈🎉: available soon
 
 Designed with Canva by Zextention 🎨💓
